@@ -1,0 +1,8 @@
+@import "tailwindcss";
+ 
+ @theme {
+  --font-dmfont:"DM Sans", sans-serif; 
+}
+@theme {
+  --color-primary: #888888; 
+}
